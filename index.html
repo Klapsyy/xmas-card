@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Merry Christmas</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="card">
+  <div class="top">
+    <svg class="sparkle sparkle-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z" fill="#C39B4A" /></svg>
+    <svg class="sparkle sparkle-b" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z" fill="#C39B4A" /></svg>
+    <svg class="sparkle sparkle-c" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z" fill="#C39B4A" /></svg>
+    <h1 class="merry">Merry<br />Christmas</h1>
+    <p class="year">2026</p>
+    <div class="rule" aria-hidden="true">
+      <span class="rule-line"></span>
+      <svg class="rule-star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z" fill="#C39B4A" /></svg>
+      <span class="rule-line"></span>
+    </div>
+  </div>
+
+  <div class="middle">
+    <p class="kicker">A voice note</p>
+    <p class="title">For you, <em>Mom</em></p>
+    <button class="play" id="play" type="button" aria-label="Play the voice note">
+      <svg class="icon icon-play" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M17 10.5 L39 24 L17 37.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" /></svg>
+      <svg class="icon icon-pause" viewBox="0 0 48 48" aria-hidden="true" focusable="false" style="display:none"><rect x="13" y="10" width="8" height="28" rx="2.4" fill="#FFFFFF" /><rect x="27" y="10" width="8" height="28" rx="2.4" fill="#FFFFFF" /></svg>
+    </button>
+    <p class="time" id="time">2:52</p>
+    <p class="from">from your son, Luke
+      <svg class="heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.2 C12 21.2 2.6 15.6 2.6 9.4 C2.6 6.4 5 4.2 7.7 4.2 C9.5 4.2 11.1 5.2 12 6.7 C12.9 5.2 14.5 4.2 16.3 4.2 C19 4.2 21.4 6.4 21.4 9.4 C21.4 15.6 12 21.2 12 21.2 Z" fill="#B3323C" /></svg>
+    </p>
+    <p class="error" id="error" hidden>The memo didn't start playing. Tap the button again.</p>
+  </div>
+
+  <div class="bottom" aria-hidden="true">
+    <svg class="holly" viewBox="0 0 72 66" focusable="false">
+      <g transform="rotate(-42 36 58)"><path d="M36 58 C19 50 12 26 36 4 C60 26 53 50 36 58 Z" fill="#2F6B4B" /><path d="M36 56 L36 10" stroke="#4E8F6A" stroke-width="1.4" opacity="0.7" /></g>
+      <g transform="rotate(42 36 58)"><path d="M36 58 C19 50 12 26 36 4 C60 26 53 50 36 58 Z" fill="#2A5F43" /><path d="M36 56 L36 10" stroke="#4E8F6A" stroke-width="1.4" opacity="0.6" /></g>
+      <path d="M36 58 C19 50 12 26 36 4 C60 26 53 50 36 58 Z" fill="#357A55" />
+      <path d="M36 56 L36 10" stroke="#5C9E79" stroke-width="1.4" opacity="0.75" />
+      <circle cx="27" cy="53" r="4.8" fill="#B3323C" />
+      <circle cx="45" cy="53" r="4.8" fill="#B3323C" />
+      <circle cx="36" cy="60" r="4.8" fill="#A62B35" />
+    </svg>
+
+    <svg class="cane flip" viewBox="0 0 48 84" focusable="false">
+      <path d="M12 76 V30 A12 12 0 0 1 36 30 V44" fill="none" stroke="#D9C7A8" stroke-width="13.5" stroke-linecap="round" />
+      <path d="M12 76 V30 A12 12 0 0 1 36 30 V44" fill="none" stroke="#FFFDF7" stroke-width="11" stroke-linecap="round" />
+      <path d="M12 76 V30 A12 12 0 0 1 36 30 V44" fill="none" stroke="#B3323C" stroke-width="11" stroke-dasharray="6 9" />
+    </svg>
+
+    <svg class="reindeer" viewBox="0 0 72 76" focusable="false">
+      <g stroke="#8A5A3B" stroke-width="2.8" stroke-linecap="round" fill="none">
+        <path d="M25 27 C21 19 17 15 11 11" />
+        <path d="M22 21 C19 17 15 15 11 17" />
+        <path d="M47 27 C51 19 55 15 61 11" />
+        <path d="M50 21 C53 17 57 15 61 17" />
+      </g>
+      <ellipse cx="17" cy="32" rx="7" ry="4.4" fill="#8A5A3B" transform="rotate(-28 17 32)" />
+      <ellipse cx="55" cy="32" rx="7" ry="4.4" fill="#8A5A3B" transform="rotate(28 55 32)" />
+      <ellipse cx="36" cy="40" rx="17" ry="16" fill="#9C6A46" />
+      <ellipse cx="36" cy="49" rx="10" ry="8" fill="#D7B08A" />
+      <circle cx="29" cy="37" r="2.3" fill="#2A1C14" />
+      <circle cx="43" cy="37" r="2.3" fill="#2A1C14" />
+      <circle cx="36" cy="52" r="4.2" fill="#B3323C" />
+    </svg>
+
+    <svg class="cane" viewBox="0 0 48 84" focusable="false">
+      <path d="M12 76 V30 A12 12 0 0 1 36 30 V44" fill="none" stroke="#D9C7A8" stroke-width="13.5" stroke-linecap="round" />
+      <path d="M12 76 V30 A12 12 0 0 1 36 30 V44" fill="none" stroke="#FFFDF7" stroke-width="11" stroke-linecap="round" />
+      <path d="M12 76 V30 A12 12 0 0 1 36 30 V44" fill="none" stroke="#B3323C" stroke-width="11" stroke-dasharray="6 9" />
+    </svg>
+
+    <svg class="holly flip" viewBox="0 0 72 66" focusable="false">
+      <g transform="rotate(-42 36 58)"><path d="M36 58 C19 50 12 26 36 4 C60 26 53 50 36 58 Z" fill="#2F6B4B" /><path d="M36 56 L36 10" stroke="#4E8F6A" stroke-width="1.4" opacity="0.7" /></g>
+      <g transform="rotate(42 36 58)"><path d="M36 58 C19 50 12 26 36 4 C60 26 53 50 36 58 Z" fill="#2A5F43" /><path d="M36 56 L36 10" stroke="#4E8F6A" stroke-width="1.4" opacity="0.6" /></g>
+      <path d="M36 58 C19 50 12 26 36 4 C60 26 53 50 36 58 Z" fill="#357A55" />
+      <path d="M36 56 L36 10" stroke="#5C9E79" stroke-width="1.4" opacity="0.75" />
+      <circle cx="27" cy="53" r="4.8" fill="#B3323C" />
+      <circle cx="45" cy="53" r="4.8" fill="#B3323C" />
+      <circle cx="36" cy="60" r="4.8" fill="#A62B35" />
+    </svg>
+  </div>
+
+  <audio id="audio" src="voice-note.mp3" preload="metadata" playsinline webkit-playsinline></audio>
+</main>
+
+<script>
+(function () {
+  var audio = document.getElementById('audio');
+  var button = document.getElementById('play');
+  var playIcon = button.querySelector('.icon-play');
+  var pauseIcon = button.querySelector('.icon-pause');
+  var time = document.getElementById('time');
+  var error = document.getElementById('error');
+  var LENGTH = 172.4;
+
+  function clock(seconds) {
+    var total = Math.max(0, Math.round(seconds));
+    return Math.floor(total / 60) + ':' + ('0' + (total % 60)).slice(-2);
+  }
+
+  function paint(playing, elapsed) {
+    playIcon.style.display = playing ? 'none' : 'block';
+    pauseIcon.style.display = playing ? 'block' : 'none';
+    button.setAttribute('aria-label', playing ? 'Pause the voice note' : 'Play the voice note');
+    time.textContent = (playing || elapsed > 0) ? clock(elapsed) + ' / ' + clock(LENGTH) : clock(LENGTH);
+  }
+
+  button.addEventListener('click', function () {
+    if (audio.paused) {
+      var started = audio.play();
+      if (started && started.catch) {
+        started.catch(function () { error.hidden = false; paint(false, audio.currentTime); });
+      }
+    } else {
+      audio.pause();
+    }
+  });
+
+  audio.addEventListener('play', function () { error.hidden = true; paint(true, audio.currentTime); });
+  audio.addEventListener('pause', function () { paint(false, audio.currentTime); });
+  audio.addEventListener('ended', function () { audio.currentTime = 0; paint(false, 0); });
+  audio.addEventListener('timeupdate', function () { paint(!audio.paused, audio.currentTime); });
+  audio.addEventListener('canplay', function () { error.hidden = true; });
+})();
+</script>
+</body>
+</html>
